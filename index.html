@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100e">
+  <meta name="description" content="Sabeel – My Journey. A personal Islamic growth and life-planning companion.">
+  <title>Sabeel – My Journey</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">S</div>
+        <div>
+          <div class="brand-name">Sabeel</div>
+          <div class="brand-subtitle">MY JOURNEY</div>
+        </div>
+      </div>
+
+      <div class="nav-label">MENU</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <button class="nav-link active" data-page="dashboard"><span>⌂</span> Overview</button>
+        <button class="nav-link" data-page="islamic"><span>☾</span> Islamic Life</button>
+        <button class="nav-link" data-page="journey"><span>◈</span> 90-Day Journey</button>
+        <button class="nav-link" data-page="tasks"><span>▤</span> Tasks & Habits</button>
+        <button class="nav-link" data-page="routine"><span>◷</span> Daily Routine</button>
+        <button class="nav-link" data-page="growth"><span>↗</span> Personal Growth</button>
+        <button class="nav-link" data-page="journal"><span>✎</span> Journal</button>
+        <button class="nav-link" data-page="finance"><span>◇</span> Finance</button>
+        <button class="nav-link" data-page="reports"><span>▥</span> Reports</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-quote">
+          <span class="quote-symbol">“</span>
+          <p>Small consistent deeds are beloved.</p>
+          <small>Keep moving forward.</small>
+        </div>
+        <button class="nav-link" data-page="settings"><span>⚙</span> Settings</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="topbar-heading">
+          <div class="eyebrow" id="topEyebrow">YOUR PERSONAL SPACE</div>
+          <h1 id="pageTitle">Overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="today-label" id="todayLabel"></span>
+          <button class="icon-button" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">☼</button>
+          <button class="profile-button" id="profileShortcut" title="Profile">S</button>
+        </div>
+      </header>
+
+      <section class="page-content" id="pageContent" aria-live="polite"></section>
+
+      <footer class="app-footer">
+        <span>© Sabeel – My Journey</span>
+        <span>One day at a time · One step towards betterment</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 id="modalTitle">Details</h2>
+        <button class="icon-button" id="modalClose" aria-label="Close">×</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

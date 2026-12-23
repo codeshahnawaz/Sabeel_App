@@ -1,0 +1,20 @@
+
+{
+  "name": "Sabeel – My Journey",
+  "short_name": "Sabeel",
+  "description": "Your personal Islamic growth and life-planning companion.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10100e",
+  "theme_color": "#10100e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
